@@ -1,0 +1,42 @@
+# Build artifacts
+/build/
+/Debug/
+/Release/
+/*.o
+/*.elf
+/*.hex
+/*.bin
+/*.map
+/*.list
+
+# STM32CubeMX generated build dirs
+/MDK-ARM/
+/EWARM/
+/SW4STM32/
+/STM32CubeIDE/
+/*.launch
+
+# IDE metadata
+/.settings/
+/*.project
+/*.cproject
+/.vscode/
+/*.swp
+*.user
+*.suo
+*.db
+*.log
+
+# Generated code backups
+*.bak
+*.orig
+*.rej
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python / helper scripts
+__pycache__/
+*.pyc
